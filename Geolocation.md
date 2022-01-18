@@ -17,7 +17,8 @@ While the GeoLite database is free, a signup at [MaxMind](https://dev.maxmind.co
 
 ### Default and Custom Installation Locations
 
-By default, `config.yaml` is set to look for the MaxMind database at `database: '/usr/share/GeoIP/GeoLite2-City.mmdb'`. If you opt to install the database in a different location, update this path in [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml):
+By default, `config.yaml` is set to look for the MaxMind database at `database: '/usr/share/GeoIP/GeoLite2-City.mmdb'`. 
+If you opt to install the database in a different location, update this path in [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml):
 
 
 ```yaml
