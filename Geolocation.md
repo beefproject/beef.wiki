@@ -9,18 +9,21 @@ BeEF has several methods to determine the hooked browser's physical location.
 
 ## Enabling IP Geolocation
 
-To enable IP Geolocation, download the MaxMind database. This can be achieved by using the `./update-geoipdb` script:
+Recent changes to the GeoLite (free geolocation database from MaxMind) service has meant that it will need to be manually downloaded and added to BeEF to enable GeoLocation functionality.
 
-```bash
-./update-geoipdb
-```
+### Create MaxMind Account and Download .mmdb
 
-By default, the MaxMind database is installed into `/opt/GeoIP`. If you opt to install the database manually or change the path, you'll also need to update the path in [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml):
+While the GeoLite database is free, a signup at [MaxMind](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data?lang=en) is still required. After creating account, locate the GeoLite2 City database in `.mmdb` format and place it in the location specified by `config.yaml`
+
+### Default and Custom Installation Locations
+
+By default, `config.yaml` is set to look for the MaxMind database at `database: '/usr/share/GeoIP/GeoLite2-City.mmdb'`. If you opt to install the database in a different location, update this path in [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml):
+
 
 ```yaml
     geoip:
         enable: true
-        database: '/opt/GeoIP/GeoLite2-City.mmdb'
+        database: '/usr/share/GeoIP/GeoLite2-City.mmdb'
 ```
 
 ## Modules
