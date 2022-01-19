@@ -36,21 +36,12 @@ The [[Geolocation|Module: Geolocation]] module will retrieve the physical locati
 
 #### Get Geolocation
 
-The [[Get Geolocation|Module: Get Geolocation]] module will retrieve the physical location of the hooked browser using the Geo-location API. The user will be prompted to share their location with the hooked origin, unless the hooked origin has been white-listed previously.
+The [[Get Geolocation|Module: Get Geolocation]] module will retrieve the physical location of the hooked browser using the browser Geo-location API. The user will be prompted to share their location with the hooked origin, unless the hooked origin has been white-listed previously.
 
 
-#### Get Physical Location
+#### Get Geolocation (Third-Party)
 
-The [[Get Physical Location|Module: Get Physical Location]] module will retrieve Geo-location information based on the neighbouring wireless access points using commands encapsulated within a self-signed Java Applet. The user will be prompted to run the Java applet.
-
-The details will include:
-
-* GPS Coordinates details
-* Street Address details
-
-If the victim machine has a firewall that monitors outgoing connections (Zonealarm, LittleSnitch, etc), calls to Google maps will be alerted.
-
-Note that modern Java (as of Java 7u51) will outright refuse to execute self-signed Java applets unless they're added to the exception list.
+The Get Geolocation (Third-Party) module retrieves the physical location of the hooked browser using third-party hosted geolocation APIs.
 
 ***
 
