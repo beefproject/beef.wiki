@@ -13,7 +13,19 @@ Recent changes to the GeoLite (free geolocation database from MaxMind) service h
 
 ### Create MaxMind Account and Download .mmdb
 
-While the GeoLite database is free, a signup at [MaxMind](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data?lang=en) is still required. After creating account, locate the GeoLite2 City database in `.mmdb` format and place it in the location specified by `config.yaml`
+While the GeoLite database is free, a signup at [MaxMind](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data?lang=en) is still required.
+
+After an creating account, locate the GeoLite2 City database in `.mmdb` format and place it in the location specified by `config.yaml`.
+
+Alternatively, install [geoipupdate](https://dev.maxmind.com/geoip/updating-databases?lang=en#using-geoip-update) and update `/etc/GeoIP.conf`:
+
+```yaml
+AccountID <account id>
+LicenseKey <license key>
+EditionIDs GeoLite2-City
+```
+
+Then run `geoipupdate` to update the database. The default path for the database is `/usr/share/GeoIP/GeoLite2-City.mmdb`.
 
 ### Default and Custom Installation Locations
 
