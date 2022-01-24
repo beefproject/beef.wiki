@@ -1,5 +1,13 @@
 This section is dedicated to a more verbose release notes.
 
+## 0.5.4.0
+
+__TODO__
+
+## 0.5.3.0
+
+__TODO__
+
 ## 0.5.2.0
 
 ### Core - Fixed public hook url configuration settings (#1785)
