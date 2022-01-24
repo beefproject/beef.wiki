@@ -1,7 +1,9 @@
 # Module Format
-## The Module Documentation is set out in the following ways:
+
+The command module documentation is set out in the following format:
 
 ### Summary
+
 Describe the following things:
 
      * Objective:   -What is the intent of the module, what is the module doing and what is the intended outcome.
