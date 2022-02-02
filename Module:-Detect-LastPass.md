@@ -3,7 +3,7 @@
 Describe the following things:
 
      * Objective:   This module checks if the LastPass extension is installed and active
-     * Date:        2013.Uupdated 2022
+     * Date:        2013.Updated 2022
      * Author/s:    xntrik, DeezyE
      * Browsers:    Firefox
      * Code         [Code](https://github.com/beefproject/beef/tree/master/modules/browser/detect_lastpass)
