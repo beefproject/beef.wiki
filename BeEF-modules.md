@@ -29,6 +29,7 @@ Applicable feedback for the module goes here.
 ## Browser
 1. [[Browser Fingerprinting|Module:-browser-fingerprint]]
 1. [[Detect Firebug|Module:-Detect-Firebug]]
+1. [[Detect Lastpass|Module:-Detect-LastPass]]
 1. [[Detect Popup block|Module:-Detect-popup-blocker]]
 1. [[Detect Unsafe ActiveX|Module:-Detect-Unsafe-ActiveX]]
 1. [[Get Visited Domains|Module:-Get-Visited-Domains]]
