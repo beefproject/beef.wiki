@@ -12,9 +12,12 @@ Describe the following things:
 
 The module looks for the presence of LastPass extension artifacts within a page.
 Either via the background image added to input fields:
-IMAGE HERE
+
+![Input field](https://user-images.githubusercontent.com/36595182/152074398-1ced8414-7bcd-4f93-a5ad-ae0847661a96.png)
+
 Or via the LastPass iframe 
-IMAGE HERE
+
+![image](https://user-images.githubusercontent.com/36595182/152074444-5985e832-4e45-4450-b2b4-ca3339238837.png)
 
 The module will output result to the UI depending on which artifact was found
 
