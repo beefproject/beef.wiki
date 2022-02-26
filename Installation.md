@@ -163,6 +163,7 @@ To start BeEF, first change the username and password config.yaml and then simpl
 If you want to install the test pre-requisites just run:
 
 ``` bash
+$ sudo apt-get install espeak lame
 $ bundle install --with test
 ```
 
