@@ -1,5 +1,24 @@
 ## Introduction
-BeEF has four modules that have been developed to help maintain persistence on hooked browsers.
+
+BeEF has several modules that have been developed to help maintain persistence on hooked browsers.
+
+The modules can be found here:
+
+* https://github.com/beefproject/beef/tree/master/modules/persistence
+
+**Note (2022)**
+
+Most of the information on this page is wrong and outdated. Current status of persistence modules:
+
+* confirm_close_tab - still worked last i checked; but not as effective as it used to be.
+* hijack_opener - works, but requires specific conditions.
+* iframe_above - not sure; and requires user interaction.
+* invisible_htmlfile_activex - nice bug, but only ever worked in IE11. now patched.
+* jsonp_service_worker - not sure; and dependent on the web site exposing JSONP.
+* man_in_the_browser - patched many years ago. never worked in IE.
+* popunder_window - browsers now block popups by default; however, this module still works if the users clicks somewhere on the page.
+* popunder_window_ie - nice bug, but only ever worked in IE11. now patched.
+
 
 #### Table of Contents
 
