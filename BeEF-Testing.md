@@ -14,6 +14,8 @@ To run all tests, run (from `<beef_root>`):
 
 `bundle exec rake --all`
 
+**Note: Change the username and password in `config.yaml` both to 'beef' or one of the tests will fail. This is a known issue https://github.com/beefproject/beef/issues/2182**
+
 Otherwise, to run only some testing categories, for instance 'spec', run:
 
 `bundle exec rake spec`
