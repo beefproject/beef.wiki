@@ -1,6 +1,6 @@
 ## Introduction
 
-__A recent discussion on persistence: 
+_A recent discussion on persistence: _
 (https://github.com/beefproject/beef/issues/2318)[https://github.com/beefproject/beef/issues/2318]
 
 BeEF has several modules that have been developed to help maintain persistence on hooked browsers.
