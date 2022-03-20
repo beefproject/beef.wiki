@@ -28,7 +28,9 @@ http://<your WAN IP address>:3000/ui/panel
 
 If you cannot access the admin panel, then your network configuration is broken. BeEF does not have access to your router and cannot configure your network for you. You'll need to review your network configuration to ensure the port is forwarded correctly.
 
-Once you've confirmed that port 3000 is accessible remotely, ensure `beef.http.public` and `beef.http.public_port` are set to the public WAN IP address and public WAN port respectively in `config.yaml`. Note, you'll need to restart BeEF after making changes to the configuration file.
+Once you've confirmed that port 3000 is accessible remotely, ensure `beef.http.public` and `beef.http.public_port` are set to the public WAN IP address and public WAN port respectively in `config.yaml`.
+
+You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. As a result, if you leave a hooked page open during configuration, you will need to refresh the page after applying these changes in order to update the hook.
 
 Additionally, ports `61985/tcp` and `61986/tcp` must also be forwarded if web sockets are enabled for communicating with BeEF. Likewise, some BeEF extensions, such as IPEC and DNS, require additional ports to be forwarded. Review the associated `config.yaml` file for each extension and ensure the appropriate ports are forwarded.
 
@@ -48,7 +50,7 @@ Specify the public domain name `beef.http.public` and public port `beef.http.pub
 ```yaml
         debug: false # Will print verbose message in BeEF console
         host: "localhost" # IP address of the web server
-        port: "3000" #Port of the web server
+        port: "3000" # Port of the web server
 
         public: 
             host: "<your-id>.ngrok.io"      # public hostname/IP address
@@ -66,8 +68,10 @@ Specify the public domain name `beef.http.public` and public port `beef.http.pub
 You should then be able to access BeEF using the following URL:
 
 ```
-http://<your-id>.ngrok.io/ui/panel
+https://<your-id>.ngrok.io/ui/panel
 ```
+
+You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. As a result, if you leave a hooked page open during configuration, you will need to refresh the page after applying these changes in order to update the hook.
 
 ### Can I use a domain name instead of IP address for the BeEF hook?
 
