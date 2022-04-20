@@ -16,6 +16,7 @@
 1. [[Persistence|Persistence]]
 1. [[Creating a Module|Module-creation]]
 1. [[Geolocation|Geolocation]]
+1. [[Using-BeEF-With-NGROK|Using-BeEF-With-NGROK]]
 
 ## III - Advanced Utilization
 
