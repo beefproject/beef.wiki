@@ -47,4 +47,4 @@
 1. [[Other|Other]]
 1. [[References|References]]
 1. [[Modules|BeEF-modules]]
-1. [[ReleaeseNotes|Release-Notes]]
+1. [[Release Notes|Release-Notes]]
