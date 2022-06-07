@@ -34,21 +34,9 @@ Please update the section shown in the example below:
 ## Access Controls
 ### Network Limitations
 
-
-The web interface for hooking or for managing BeEF can be limited by subnet. 
-This is done in the 
-```
-$ beef/config.yaml 
-```
- in the Interface / IP restrictions or 
-```
-$ beef/config.yaml.beef.restrictions.https
-```
-
 The web interface for hooking or managing BeEF can be limited by subnet. 
 
-This can be done in the [`beef/config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml) file under the Interface / IP restrictions subsection (`beef/config.yaml.beef.restrictions`)
-
+This can be done in the [`beef/config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml) file under the Interface / IP restrictions subsection (`beef.restrictions`).
 
 **Access to the management interface should be restricted using the `permitted_ui_subnet` access control.**
 
@@ -159,7 +147,7 @@ The Demos extension should be disabled when using BeEF in production by setting 
 
 ### Metasploit
 
-To enable Metasploit you need to enable it in `beef/config.yaml.beef.extensions.metasploit` by changing the value to true.
+To enable the Metasploit extension, set `beef.extensions.metasploit` to `true` in the configuration file.
 
 ```yaml
 extension:
@@ -168,7 +156,7 @@ extension:
                    enable: true
 ```
 
-The Metasploit extension should be configured by modifying the config file that is in [`extensions/metasploit/config.yml`](https://github.com/beefproject/beef/blob/master/extensions/metasploit/config.yaml) (see below) `beef/extensions/metasploit/config.yaml.beef.extensions.metasploit`:
+The Metasploit extension should be configured by modifying the [`extensions/metasploit/config.yml`](https://github.com/beefproject/beef/blob/master/extensions/metasploit/config.yaml) configuration file:
 
 ```yaml
             name: 'Metasploit'
