@@ -174,6 +174,12 @@ This will clone the latest version of Metasploit to /tmp/msf-test/
 To check Ruby Gems for known vulnerabilities, run:
 `bundle exec rake bundle_audit`
 
+### Guard
+
+You can now use guard during your development processes, this will add automatic testing of changes made as you develop.
+[https://github.com/guard/guard](https://github.com/guard/guard)
+
+`bundle exec guard`
 
 
 ## Conclusion
