@@ -18,7 +18,7 @@ Be sure to read the [[documentation|Metasploit]] (and [[here|Configuration]] als
 
 ### How do I configure BeEF on a server behind NAT?
 
-[Forward](https://en.wikipedia.org/wiki/Port_forwarding) the public port (default 3000/tcp) from your border router to `<LAN IP>:3000` of the BeEF server.
+[Forward](https://en.wikipedia.org/wiki/Port_forwarding) the public port (default 3000/tcp) from your border router to the BeEF server (`<LAN IP>:3000`).
 
 Check that your network configuration is working correctly by attempting to access the admin panel:
 
@@ -30,41 +30,44 @@ If you cannot access the admin panel, then your network configuration is broken.
 
 Once you've confirmed that port 3000 is accessible remotely, ensure `beef.http.public` and `beef.http.public_port` are set to the public WAN IP address and public WAN port respectively in `config.yaml`.
 
-You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. As a result, if you leave a hooked page open during configuration, you will need to refresh the page after applying these changes in order to update the hook.
+You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. Note that if you leave a hooked page open during configuration, you will need to refresh the hooked page after applying these changes for the browser to fetch the updated hook file.
 
 Additionally, ports `61985/tcp` and `61986/tcp` must also be forwarded if web sockets are enabled for communicating with BeEF. Likewise, some BeEF extensions, such as IPEC and DNS, require additional ports to be forwarded. Review the associated `config.yaml` file for each extension and ensure the appropriate ports are forwarded.
 
 
 ### How do I configure BeEF with ngrok?
 
-[Download ngrok](https://ngrok.com/), then tunnel your BeEF port (default: `3000`):
+Download [ngrok](https://ngrok.com/), then tunnel traffic to your BeEF server (port `3000` by default).
 
-This can be achieved with the following command, which tells ngrok to open a tunnel from port `80` on the public server to port `3000` on your local host.
+This can be achieved with the following command, which tells ngrok to open a tunnel to port `3000` on your local host.
 
 ```
 $ ngrok http 3000
 ```
 
-Specify the public domain name `beef.http.public` and public port `beef.http.public_port` in `config.yaml`:
+ngrok prints the publicly accessible forwarded tunnel URL(s) to terminal upon startup. Start BeEF, and ensure you can access the admin interface using the forwarded ngrok URL: `https://your.ngrok.url/ui/panel`.
+
+Once you've verified your ngrok tunnel is configured correctly, you'll need to tell BeEF about the ngrok host and port (BeEF only knows about its own local network interface IP addresses).
+
+In order for the client-side BeEF JavaScript hook to be able to connect back to BeEF, the hook JavaScript needs to be generated with the correct connect-back details. The connect-back host, post and protocol (http/https), are configured in `beef.http.public:*` properties in the `config.yaml` configuration file. For example:
+
 
 ```yaml
 beef:
+
     # ...
+
     http:
+
         # ...
+
         public: 
-            host: "<your-id>.ngrok.io"      # public hostname/IP address
-            port: "443"
-            https: true
+            host: "<ngrok-id>.ngrok.io" # ngrok domain name for forwarding URL
+            port: "443"                 # ngrok port for forwarding URL (443 for HTTPS)
+            https: true                 # ngrok supports HTTPS by default
 ```
 
-You should then be able to access BeEF using the following URL:
-
-```
-https://<your-id>.ngrok.io/ui/panel
-```
-
-You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. As a result, if you leave a hooked page open during configuration, you will need to refresh the page after applying these changes in order to update the hook.
+You'll need to restart BeEF after making changes to the configuration file. These changes to the configuration file are used to generated the BeEF hook JavaScript file. Note that if you leave a hooked page open during configuration, you will need to refresh the hooked page after applying these changes for the browser to fetch the updated hook file.
 
 ### Can I use a domain name instead of IP address for the BeEF hook?
 
@@ -85,7 +88,7 @@ export LC_ALL=en_US.UTF-8
 
 If you're getting the error `Your local changes to the following files would be overwritten by merge: Gemfile.lock` it means BeEF's dependencies were recently updated.
 
-To fix, run `git checkout Gemfile.lock`, then update BeEF and run `bundle install` to install the updated packages.
+To fix, run `git checkout Gemfile.lock`, then update BeEF, and finally run `bundle install` to install the updated packages.
 
 ### Installation of BeEF on Raspbian
 
