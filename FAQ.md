@@ -71,7 +71,7 @@ You'll need to restart BeEF after making changes to the configuration file. Thes
 
 ### Can I use a domain name instead of IP address for the BeEF hook?
 
-Yes! Simply specify the public domain name and port in `beef.http.public` and `beef.http.public_port` respectively in `config.yaml`.
+Yes! Simply specify the public domain name and port in `beef.http.public.host` and `beef.http.public.port` respectively in `config.yaml`.
 
 
 ### How do I fix `ArgumentError - invalid byte sequence in US-ASCII` ?
