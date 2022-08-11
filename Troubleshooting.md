@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=qAJ8IF4HI20
+Apply the [Scientific method](https://www.youtube.com/watch?v=qAJ8IF4HI20).
