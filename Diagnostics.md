@@ -1,0 +1,1 @@
+# Temple page for problem solving
