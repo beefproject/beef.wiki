@@ -2,6 +2,7 @@
 
 1. [[Introducing BeEF|Introducing-BeEF]]
 1. [[Installation|Installation]]
+1. [[Troubleshooting|Troubleshooting]]
 
 ## II - Basic Utilization
 
