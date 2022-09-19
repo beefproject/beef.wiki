@@ -12,9 +12,17 @@
 
 
 ### 'Bundle install doesn't work'
-Run bundle install to install missing gems but it doesn't work.
-Try to remove Gemfile.lock and install gems manually
+Run bundle install to install missing gems but if it doesn't work.
+Try to remove Gemfile.lock and install gems manually.
+Run
+    cd /path/to/beef 
+    gem install bundler 
+    bundle install  `
 
+If you receive the error: `An error occurred while installing XXXX (x.x.x), and Bundler cannot continue.`
+Run
+
+    gem install XXXX
 
 # When creating an Issue in github
 
