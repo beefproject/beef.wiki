@@ -16,6 +16,23 @@ Be sure to read the [[documentation|Metasploit]] (and [[here|Configuration]] als
 * Ensure that if `SSL=y` was supplied to Metasploit when starting msgrpc then `beef.extension.metasploit.ssl` is set to `true`.
 
 
+
+## Bundle install doesn't work
+Run `bundle install` to install missing gems but if it doesn't work.
+Try to remove the Gemfile.lock file and install gems manually.
+
+Run
+
+    cd /path/to/beef 
+    gem install bundler 
+    bundle install
+
+If you receive the error: `An error occurred while installing XXXX (x.x.x), and Bundler cannot continue.`
+Run
+
+    gem install XXXX
+
+
 ### How do I configure BeEF on a server behind NAT?
 
 [Forward](https://en.wikipedia.org/wiki/Port_forwarding) the public port (default 3000/tcp) from your border router to the BeEF server (`<LAN IP>:3000`).
