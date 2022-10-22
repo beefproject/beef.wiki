@@ -18,20 +18,20 @@ Be sure to read the [[documentation|Metasploit]] (and [[here|Configuration]] als
 
 
 ## Bundle install doesn't work
-Run `bundle install` to install missing gems but if it doesn't work.
-Try to remove the Gemfile.lock file and install gems manually.
 
-Run
+Run `bundle install` to install missing gems.
 
+```
     cd /path/to/beef 
     gem install bundler 
     bundle install
+```
 
-If you receive the error: `An error occurred while installing XXXX (x.x.x), and Bundler cannot continue.`
-Run
+If this doesn't work, try removing the Gemfile.lock file and install gems manually. For example, if you receive the error: `An error occurred while installing XXXX (x.x.x), and Bundler cannot continue.` try install the gem manually:
 
+```
     gem install XXXX
-
+```
 
 ### How do I configure BeEF on a server behind NAT?
 
