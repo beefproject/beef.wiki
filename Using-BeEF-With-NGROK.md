@@ -1,3 +1,5 @@
+Note: you need a paid account to use ngrok with BeEF.
+
 Download [ngrok](https://ngrok.com/), then tunnel traffic to your BeEF server (port `3000` by default).
 
 This can be achieved with the following command, which tells ngrok to open a tunnel to port `3000` on your local host.
