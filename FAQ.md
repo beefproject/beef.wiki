@@ -72,6 +72,10 @@ export LANGUAGE=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 ```
 
+### How do I fix `Could not find a JavaScript runtime` ?
+
+Install NodeJS.
+
 ### Why does BeeF update fail?
 
 If you're getting the error `Your local changes to the following files would be overwritten by merge: Gemfile.lock` it means BeEF's dependencies were recently updated.
