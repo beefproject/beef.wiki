@@ -2,6 +2,13 @@ Follow the [Docker Installation Guide](https://docs.docker.com/get-docker/) setu
 
 Running BeEF through Docker alleviates any host setup pains, making the installation process as simple as executing a few commands.
 
+#### Table of Contents <!-- omit in toc -->
+- [Setting Your Credentials](#setting-your-credentials)
+- [Building Your Image & Container](#building-your-image--container)
+- [Troubleshooting](#troubleshooting)
+- [Connecting to BeEF](#connecting-to-beef)
+- [Updating Your Image](#updating-your-image)
+
 ### Setting Your Credentials
 
 It is essential that you set your credentials *before* building your Docker image. BeEF by default has it's credentials set to `beef:beef`, but does not allow authentication with default credentials. Consequently if you build an image without changing the credentials you will not be able to authenticate your container's BeEF instance.
