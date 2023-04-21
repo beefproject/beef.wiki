@@ -2,6 +2,8 @@
 
 The proxy and requester extensions are designed to send requests through a victim browser. It tries to use cross origin requests, but will not work unless the target endpoint allows so. Most of the time, only same-origin requests will return responses.
 
+The proxy extension starts a HTTP proxy on port 6789 by default.
+
 ## Configuration
 
 To enable the two extensions, simply change enable to true in the config.yaml file(s).
