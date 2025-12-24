@@ -223,6 +223,9 @@ Usage: beef [options]
     -c, --config FILE                Load a different configuration file: if it's called custom-config.yaml, git automatically ignores it.
     -p, --port PORT                  Change the default BeEF listening port
     -w, --wsport WS_PORT             Change the default BeEF WebSocket listening port
+    -d, --update-disabled            Skips update
+    -u, --update-auto                Automatic update with no prompt
+    -h, --help                       Show this help
 ```
 
 Once configured, you can check that Metasploit modules are loaded when launching BeEF:
