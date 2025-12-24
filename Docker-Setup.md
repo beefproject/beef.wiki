@@ -23,6 +23,9 @@ With your preferred text editor open the `config.yaml` file found in the BeEF ro
   ...SNIP...
 ```
 
+### HTTPS Configuration
+BeEF can also be configured to serve the web interface and hook over HTTPS. HTTPS is enabled via the HTTP settings in [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml). Read the [Configuration](https://github.com/beefproject/beef/wiki/Configuration) for details.
+
 ### Building Your Image & Container
 
 
