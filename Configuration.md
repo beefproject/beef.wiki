@@ -104,6 +104,17 @@ The web server can be fully configured, this is done in the HTTP subsection of t
         session_cookie_name: "BEEFSESSION" # Name of BeEF cookie
 ```
 
+### HTTPS Configuration
+
+BeEF can serve the web interface and hook over HTTPS.
+This can be enabled by setting the following option in the HTTP section of [`config.yaml`](https://github.com/beefproject/beef/blob/master/config.yaml):
+
+```yaml
+    http:
+        https:
+            enabled: true
+```
+
 ### Web Server Imitation
 
 BeEF also features rudimentary web server imitation. The root page and HTTP 404 error pages can be changed to reflect one of several popular web servers (Apache, IIS, NGINX) using the `beef.http.web_server_imitation` directive.
