@@ -219,7 +219,7 @@ You can also use the following options:
 Usage: beef [options]
     -x, --reset                      Reset the database
     -v, --verbose                    Display debug information
-    -a, --ascii_art                  Prints BeEF ascii art
+    -a, --ascii-art                  Prints BeEF ascii art
     -c, --config FILE                Load a different configuration file: if it's called custom-config.yaml, git automatically ignores it.
     -p, --port PORT                  Change the default BeEF listening port
     -w, --wsport WS_PORT             Change the default BeEF WebSocket listening port
