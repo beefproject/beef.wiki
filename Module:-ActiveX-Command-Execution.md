@@ -4,7 +4,7 @@
 * **Authors**: bcoles
 * **Browsers**: IE
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/local_host/activex_command_execution)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/exploits/local_host/activex_command_execution)
 
 ## Internal Working
 

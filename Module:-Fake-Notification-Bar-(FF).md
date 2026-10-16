@@ -4,7 +4,7 @@
 * **Authors**: xntrik, bcoles
 * **Browsers**: Firefox
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/fake_notfication_ff)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/fake_notification_ff)
 
 ## Internal Working
 

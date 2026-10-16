@@ -14,5 +14,5 @@ rubocop
 `
 See the docs below for more information 
 
-https://docs.rubocop.org/rubocop/0.88/index.html
+https://docs.rubocop.org/en/stable/
 

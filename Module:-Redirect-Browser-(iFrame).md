@@ -4,7 +4,7 @@
 * **Authors**: ethicalhack3r, Yori Kvitchko
 * **Browsers**: All
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/site_redirect_iframe)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/site_redirect_iframe)
 
 ## Internal Working
 

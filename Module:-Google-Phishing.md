@@ -4,7 +4,7 @@
 * **Authors**: floyd
 * **Browsers**: Chrome
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/social_engineering/gmail_phishing)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/gmail_phishing)
 
 ## Internal Working
 

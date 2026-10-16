@@ -3,7 +3,7 @@
 * **Date**: ???
 * **Authors**: bcoles
 * **Browsers**: Internet Explorer 8+, Firefox 4+, opera 11+, Chrome 4+, Safari 4+
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/get_local_storage]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_local_storage]]
 
 ## Internal Working
 

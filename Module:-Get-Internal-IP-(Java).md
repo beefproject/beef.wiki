@@ -3,7 +3,7 @@
 * **Date**: June 2012
 * **Authors**: antisnatchor
 * **Browsers**: IE, Opera, Firefox (User is notified on Chrome and Safari)
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/host/get_internal_ip]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/host/get_internal_ip_java]]
 
 Note that modern Java (as of Java 7u51) will outright refuse to execute unsigned Java applets, and will also reject self-signed Java applets unless they're added to the exception list.
 

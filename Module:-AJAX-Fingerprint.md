@@ -4,7 +4,7 @@
 * **Date**: ?
 * **Author**: qswain
 * **Browser**: Firefox, Safari
-* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/ajax_fingerprint)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/ajax_fingerprint)
 
 ## Internal Working 
 

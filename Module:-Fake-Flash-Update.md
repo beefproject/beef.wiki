@@ -54,4 +54,4 @@ _Alert message on Firefox 17_ :
 
 ## References
 
-* [Adding extensions from other websites ](http://support.google.com/chrome_webstore/bin/answer.py?hl=en&answer=2664769&p=crx_warning)
+* Adding extensions from other websites

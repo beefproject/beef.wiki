@@ -52,7 +52,7 @@ You will see bullets with different colors before each module. Internally, BeEF 
 * Grey: The command module is yet to be verified against this target
 * Red: The command module does not work against this target
 
-Note that the traffic light system indicates whether the command module works on the zombie browser and underlying operating system in use by the zombie browser; however, the module may have other requirements, such as the presence of third-party browser addons such as Flash, may require execution within a privileged zone, such as `chrome://`, or may require the presence of third-party libraries such as the [PhoneGap API](https://phonegap.com/).
+Note that the traffic light system indicates whether the command module works on the zombie browser and underlying operating system in use by the zombie browser; however, the module may have other requirements, such as the presence of third-party browser addons such as Flash, may require execution within a privileged zone, such as `chrome://`, or may require the presence of third-party libraries such as the PhoneGap API.
 
 For example, let's try to get the internal IP of the hooked browser. Select "Get Internal IP" in the Host category and click on "Execute" (this module should work on most browsers if the host has Java installed). After few seconds you will see a new command in the history part :
 

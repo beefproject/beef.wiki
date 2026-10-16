@@ -6,7 +6,7 @@
 * **Paramters** :
   * **Input Field Name** : name of input field to steal values from
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/autocomplete_theft)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_autocomplete_creds)
 
 ## Internal Working
 

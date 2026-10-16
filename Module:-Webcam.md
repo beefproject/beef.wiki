@@ -5,7 +5,7 @@
 * **Date**: June 2012
 * **Author**: floyd
 * **Browsers**: All (User will be warned)
-* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/webcam)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/webcam_html5)
 
 ## Internal Working
 

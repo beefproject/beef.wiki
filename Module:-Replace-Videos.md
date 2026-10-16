@@ -4,7 +4,7 @@
 * **Authors**: Yori Kvitchko, antisnatchor
 * **Browsers**: All
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/hooked_domain/replace_video)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/replace_video)
 
 ## Internal Working
 

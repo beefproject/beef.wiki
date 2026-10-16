@@ -4,7 +4,7 @@
 * **Authors**: bcoles
 * **Browsers**: Firefox
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/local_host/window_mail_client_dos)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/exploits/local_host/window_mail_client_dos)
 
 ## Internal Working
 

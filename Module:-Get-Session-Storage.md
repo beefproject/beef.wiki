@@ -3,7 +3,7 @@
 * **Date**: ???
 * **Authors**: bcoles
 * **Browsers**: IE 8+, Firefox 4? Opera 11+, Safari 4+
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/get_session_storage]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_session_storage]]
 
 ## Internal Working
 

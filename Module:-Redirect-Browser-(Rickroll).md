@@ -4,7 +4,7 @@
 * **Authors**: Yori Kvitchko
 * **Browsers**: All
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/rickroll)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/rickroll)
 
 ## Internal Working
 

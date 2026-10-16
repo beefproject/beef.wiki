@@ -8,7 +8,7 @@
 	* **Real URL**
 	* **jQuery selector**: selector for the element of the page in jQuery notation.
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/hooked_domain/mobilesafari_address_spoofing)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/mobilesafari_address_spoofing)
 
 ## Internal Working
 

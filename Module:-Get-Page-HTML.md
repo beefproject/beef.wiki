@@ -3,7 +3,7 @@
 * **Date**: ???
 * **Authors**: bcoles
 * **Browsers**: All
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/get_page_html]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_page_html]]
 
 ## Internal Working
 

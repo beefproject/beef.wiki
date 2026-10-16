@@ -4,7 +4,7 @@
 * **Authors**: antisnatchor
 * **Browsers**: Safari <= 5.1 on OSX
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/local_host/safari_launch_app)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/exploits/local_host/safari_launch_app)
 
 ## Internal Working
 

@@ -88,11 +88,11 @@ The admin UI is treated as an extension, thus all code is stored in `extensions/
 
 ### Console
 
-The beef console is also an extension, but is currently out of support. There is active work being done to fix it. To try it out, run `./beef-console` in the beef-console branch (https://github.com/beefproject/beef/tree/beef-console)
+The beef console is also an extension, but is currently out of support. There is active work being done to fix it. To try it out, run `./beef-console` in the beef-console branch
 
 For more information about how the console used to work, see [[BeEF-Console|BeEF-Console]]
 
-The console does not use the REST API, but directly interacts with the database through ActiveRecord. In the <a href="https://github.com/beefproject/beef/tree/beef-console">beef-console</a> branch, `./beef-console` runs separately to the server instance, but is in-sync through the database.
+The console does not use the REST API, but directly interacts with the database through ActiveRecord. In the beef-console branch, `./beef-console` runs separately to the server instance, but is in-sync through the database.
 
 
 ## Networking

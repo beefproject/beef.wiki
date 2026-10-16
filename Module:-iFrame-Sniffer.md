@@ -36,9 +36,6 @@ Content can't be directly read with this technique, but data can be inferred fro
 
 https://www.contextis.com/en/blog/framesniffing-against-sharepoint-and-linkedin
 
-(old link, maybe check it on archive.org):
-http://www.contextis.co.uk/research/blog/framesniffing/
-
 
 ## Feedback
 

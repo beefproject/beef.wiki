@@ -3,7 +3,7 @@
 * **Date**: ???
 * **Authors**: wade, bm
 * **Browsers**: All
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/alert_dialog]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/alert_dialog]]
 
 ## Internal Working
 

@@ -4,7 +4,7 @@
 * **Authors**: xntrik
 * **Browsers**: All
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/fake_notfication)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/social_engineering/fake_notification)
 
 ## Internal Working
 

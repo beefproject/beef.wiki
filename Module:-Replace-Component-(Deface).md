@@ -7,7 +7,7 @@
 	* **Target Selector**: selector for the target element(s), in jQuery's selector notation.
 	* **Deface Content**: the HTML content to replace original content with
 
-* [Code](https://github.com/beefproject/beef/tree/master/modules/hooked_domain/deface_web_page_component)
+* [Code](https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/deface_web_page_component)
 
 ## Internal Working
 

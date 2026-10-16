@@ -2,7 +2,7 @@
 * **Objective**: Extract credentials saved in the browser
 * **Authors**: bcoles
 * **Browsers**: Firefox
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/get_stored_credentials]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_stored_credentials]]
 
 ## Internal Working
 

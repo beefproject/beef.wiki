@@ -8,7 +8,7 @@
 	* **Deface Content**: the HTML content to replace original page with
 * **Browsers**: All (User will be notified)
 
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/deface_web_page]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/deface_web_page]]
 
 ## Internal Working
 

@@ -3,7 +3,7 @@
 * **Date**: ???
 * **Authors**: bcoles
 * **Browsers**: All
-* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_domain/get_cookie]]
+* [[Code|https://github.com/beefproject/beef/tree/master/modules/browser/hooked_origin/get_cookie]]
 
 ## Internal Working
 
