@@ -3,7 +3,7 @@ The following installation instructions are suitable for **Linux** based operati
 
 In theory, BeEF should work on any operating system which can run Ruby 3.0+ and NodeJS. However, only MacOS and Linux are officially supported.
 
-You will not find MacOS installation instructions in this guide.
+You will not find MacOS installation instructions in this guide. For community-contributed (unmaintained) macOS/RVM instructions, see [[MAC OSX installation using RVM|MAC-OSX-installation-using-RVM]].
 
 Alternatively, running BeEF through Docker alleviates any host setup pains. Refer to the [[Docker Setup|Docker-Setup]] instructions.
 

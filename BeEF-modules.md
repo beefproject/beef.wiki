@@ -175,6 +175,7 @@ Applicable feedback for the module goes here.
 1. [[DNS Enumeration|Module:-DNS-Enumeration]]
 1. [[Ping Sweep (Java)|Module:-Ping-Sweep-(Java)]]
 1. [[Port Scanner|Module:-Port-Scanner]]
+1. [[Fetch Port Scanner|Fetch_Port_Scanner]]
 
 ## Persistence
 

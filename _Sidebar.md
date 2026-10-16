@@ -23,6 +23,7 @@
 ## III - Advanced Utilization
 
 1. [[RESTful API|BeEF-RESTful-API]]
+1. [[Postman|Postman]]
 1. [[Autorun Rule Engine|Autorun-Rule-Engine]]
 1. [[Notifications|Notifications]]
 1. [[Console|BeEF Console]]
@@ -37,6 +38,7 @@
 1. [[Step By Step Module Creation|Module-Creation-Steps]]
 1. [[Creating a New Extension|Creating-An-Extension]]
 1. [[BeEF Testing|BeEF-Testing]]
+1. [[RuboCop|RuboCop]]
 1. [Browser & OS Compatibility](https://github.com/beefproject/beef/wiki/Browser-&-OS-Compatibility)
 1. [[Database Schema|Database-Schema]]
 1. [[Development Milestones|Milestones]]

@@ -54,7 +54,7 @@ A practical use of the TP, recorded as a screencast, can be found [[here|http://
 
 [[Images/tunnel3.png|align=center]]
 
-4. Every request sent through the TP is using the Requester extension to send new XHRs to the hooked browser. All of the raw request/response pairs are stored in the BeEF database and can be analyzed in detail via the Requester -> History tab.
+4. Every request sent through the TP is using the [[Requester extension|Proxy-and-requester-extension]] to send new XHRs to the hooked browser. All of the raw request/response pairs are stored in the BeEF database and can be analyzed in detail via the Requester -> History tab.
 
 
 [[Images/tunnel4.png|align=center]]
