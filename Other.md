@@ -10,6 +10,6 @@ email : _nbblrr@gmail.com_
 ## Notes
 
 ### Wiki improvements
-* http://blog.beefproject.com/2012/07/raspberry-pi-with-side-of-beef.html
-* Install to be completed with this : http://blog.beefproject.com/2012/06/beef-up-installing-beef.html
+* BeEF blog: "Raspberry Pi with a side of BeEF"
+* Install to be completed with this : BeEF blog: "BeEF up: installing BeEF"
 * QR Code

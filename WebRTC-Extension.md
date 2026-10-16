@@ -35,7 +35,7 @@ WebRTC can be used to retrieve the internal (behind NAT) IP address of the victi
 
 When this extension was written, the [console module](https://github.com/beefproject/beef/wiki/BeEF-Console) was still usable and supported. Unfortunately, this is no longer the case.
 
-see https://blog.beefproject.com/2015/01/hooked-browser-meshed-networks-with_26.html for console usage examples.
+see the BeEF blog post "Hooked Browser Meshed Networks" for console usage examples.
 
 ## Rest API Usage
 

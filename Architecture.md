@@ -131,7 +131,7 @@ One setup to avoid the noise is to have one "master" hooked browser constantly t
 
 <img src="Images/webrtc-internal.png">
 
-For more information regarding using WebRTC with BeEF, read https://blog.beefproject.com/2015/01/hooked-browser-meshed-networks-with_26.html
+For more information regarding using WebRTC with BeEF, read the BeEF blog post "Hooked Browser Meshed Networks"
 
 ### WebRTC mesh setup - external master browser
 

@@ -27,14 +27,14 @@ There are future plans to extend the tunneling proxy capabilities integrating Er
 
 ## Communication Flow
 
-Browser -> (TP-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> hooked browser -> (In-origin) Web Server -> hooked browser -> (TP-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> Browser
+Browser -> (TP-CS) -> hooked browser -> (In-origin) Web Server -> hooked browser -> (TP-CS) -> Browser
 
 ## Real Scenarios
 
 There are numerous real world use cases for the BeEF TP:
  * Browsing the authenticated surface of the hooked origin through the security context of the victim browser (cookies are automatically added to XmlHttpRequests with jQuery)
  * Spidering the hooked origin through the security context of the victim browser
- * Finding and exploiting SQLi with [[Burp Pro Scanner|http://portswigger.net/suite/pro.html]] and [[sqlmap|http://sqlmap.sourceforge.net/]].
+ * Finding and exploiting SQLi with [[Burp Pro Scanner|http://portswigger.net/suite/pro.html]] and [[sqlmap|https://sqlmap.org]].
 
 A practical use of the TP, recorded as a screencast, can be found [[here|http://www.youtube.com/user/TheBeefproject#p/a/u/1/Z4cHyC3lowk]] on the official BeEF Youtube channel.
 
