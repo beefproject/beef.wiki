@@ -1,6 +1,6 @@
 ## Introduction
 
-Tunneling Proxy (TP) effectively mimics a reverse HTTP proxy. It will process requests via a selected browser session. This session becomes the tunnel and its [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] the exit point. 
+Tunneling Proxy (TP) effectively mimics a reverse HTTP proxy. It will process requests via a selected browser session. This session becomes the tunnel and its hooked browser the exit point. 
 
 #### Table of Contents
 
@@ -15,11 +15,11 @@ A browser (or generally any software that supports a HTTP proxy) with its proxy 
 
 The TP will create a set of instructions based on the received request details. These instructions will induce an equivalent request in whichever browser executes them. 
 
-The instructions will be wrapped and sent to the selected browser session for execution on the [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]]. The browser becomes the exit node for the tunnel. It will perform the request and receive the HTTP response.
+The instructions will be wrapped and sent to the selected browser session for execution on the hooked browser. The browser becomes the exit node for the tunnel. It will perform the request and receive the HTTP response.
 
-The HTTP response is then communicated back to the BeEF proxy which delivers it to the browser. This process creates a tunnel with one being the TP and the other being the selected [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]].
+The HTTP response is then communicated back to the BeEF proxy which delivers it to the browser. This process creates a tunnel with one being the TP and the other being the selected hooked browser.
 
-The requests are not cross-origin: this means that if the current origin of the [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] is `http://example.com:80`, the browser using the proxy can send requests only to `http://example.com:80`.
+The requests are not cross-origin: this means that if the current origin of the hooked browser is `http://example.com:80`, the browser using the proxy can send requests only to `http://example.com:80`.
 
 There are future plans to extend the tunneling proxy capabilities integrating Erlend Oftedal's [[malaRIA|http://erlend.oftedal.no/blog/?blogid=107]]. This will allow the tunneling proxy to forward requests to every origin with a liberal cross-origin policy.
 
@@ -27,7 +27,7 @@ There are future plans to extend the tunneling proxy capabilities integrating Er
 
 ## Communication Flow
 
-Browser -> ([[TP|https://github.com/beefproject/beef/wiki/Tunneling-Proxy/]]-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] -> (In-origin) Web Server -> [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] -> ([[TP|https://github.com/beefproject/beef/wiki/Tunneling-Proxy/]]-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> Browser
+Browser -> (TP-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> hooked browser -> (In-origin) Web Server -> hooked browser -> (TP-[[CS|https://code.google.com/p/beef/w/edit/CommunicationServer]]) -> Browser
 
 ## Real Scenarios
 
@@ -40,7 +40,7 @@ A practical use of the TP, recorded as a screencast, can be found [[here|http://
 
 ## How to Use the Proxy Extension
 
-1. Select which [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] you want to use to tunnel requests. Right click on the hooked browser icon, then left click on "Use As Proxy".
+1. Select which hooked browser you want to use to tunnel requests. Right click on the hooked browser icon, then left click on "Use As Proxy".
 
 [[Images/tunnel1.png|align=center]]
 
@@ -50,11 +50,11 @@ A practical use of the TP, recorded as a screencast, can be found [[here|http://
 [[Images/tunnel2.png|align=center]]
 </p>
 
-3. In this case we had Opera (on the right of the screenshot) as the [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]] and Firefox (on the left of the screenshot) as the browser using the TP. You can see that in Firefox we're simultaneously browsing the same origin of the Opera hooked browser (without stealing any cookies).
+3. In this case we had Opera (on the right of the screenshot) as the hooked browser and Firefox (on the left of the screenshot) as the browser using the TP. You can see that in Firefox we're simultaneously browsing the same origin of the Opera hooked browser (without stealing any cookies).
 
 [[Images/tunnel3.png|align=center]]
 
-4. Every request sent through the TP is using the Requester extension to send new XHRs to the [[hooked browser|https://github.com/beefproject/beef/wiki/Hooked-Browser]]. All of the raw request/response pairs are stored in the BeEF database and can be analyzed in detail via the Requester -> History tab.
+4. Every request sent through the TP is using the Requester extension to send new XHRs to the hooked browser. All of the raw request/response pairs are stored in the BeEF database and can be analyzed in detail via the Requester -> History tab.
 
 
 [[Images/tunnel4.png|align=center]]

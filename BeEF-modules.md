@@ -136,7 +136,7 @@ Applicable feedback for the module goes here.
 1. [[Get Clipboard|Module:-Get-Clipboard]]
 1. [[Get Internal IP Java|Module:-Get-Internal-IP-(Java)]]
 1. [[Get Internal IP WebRTC|Module:-Get-Internal-IP-WebRTC]]
-1. [[Get Physical Location|Module:-Get-Physical-Location]]
+1. Get Physical Location
 1. [[Get Protocol Handlers|Module:-Get-Protocol-Handlers]]
 1. [[Get System Info Java|Module:-Get-System-Info-(Java)]]
 1. [[Hook Default Browser|Module:-Hook-Default-Browser]]
@@ -159,7 +159,7 @@ Applicable feedback for the module goes here.
 ## Miscellaneous
 
 1. [[Create Invisible Iframe|Module:-Create-Invisible-Iframe]]
-1. [[Google Search|Module:-Google-Search]]
+1. Google Search
 1. [[iFrame Event Key Logger|Module:-iFrame-Event-Key-Logger]]
 1. [[iFrame Sniffer|Module:-iFrame-Sniffer]]
 1. [[Local File Theft|Module:-Local-File-Theft]]

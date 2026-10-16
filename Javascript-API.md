@@ -487,4 +487,4 @@ TODO
 * alive
 
 ***
-[[Core BeEF Organization|Core BeEF Organization]] | [[Step By Step Module Creation|Step By Step Module Creation]]
+Core BeEF Organization | [[Step By Step Module Creation|Module-Creation-Steps]]

@@ -35,7 +35,7 @@ From these IP addresses it becomes possible to imagine the internal network addr
 
 ## Identify LAN Subnets
 
-The [[Identify LAN Subnets|Module:-Identify-LAN-Subnets]] module uses time-based XHR to determine whether any commonly used LAN IP addresses are in use on the zombie's local area network(s). 
+The Identify LAN Subnets module uses time-based XHR to determine whether any commonly used LAN IP addresses are in use on the zombie's local area network(s). 
 
 From these IP addresses, it becomes possible to imagine the internal addressing plan and more effectively utilise other BeEF modules. 
 
@@ -45,7 +45,7 @@ This module works only with Firefox and Chrome.
 
 ## Get HTTP Servers
 
-The [[Get HTTP Servers|Module:-Identify-HTTP-Servers]] module loads favicon images from predictable paths (/favicon.ico, /favicon.png, /images/favicon.ico, /images/favicon.png) on specified IP address(es) to detect web servers on the zombie's local area network(s). 
+The Get HTTP Servers module loads favicon images from predictable paths (/favicon.ico, /favicon.png, /images/favicon.ico, /images/favicon.png) on specified IP address(es) to detect web servers on the zombie's local area network(s). 
 
 From these IP addresses, it becomes possible to imagine the internal addressing plan and more effectively utilise other BeEF modules. 
 
