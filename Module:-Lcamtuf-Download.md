@@ -31,6 +31,5 @@ function donext() {
 
 ## References
 * https://lcamtuf.blogspot.co.uk/2012/05/yes-you-can-have-fun-with-downloads.html
-* http://lcamtuf.coredump.cx/fldl/
 
 ## Feedback
